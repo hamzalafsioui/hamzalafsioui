@@ -3,11 +3,8 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=90&lines=Building+Software+Humans+Trust+%26+AI+Understands;Backend+Engineering+%E2%80%A2+APIs+%E2%80%A2+Intelligent+Systems" alt="Animated introduction: building software humans trust and AI understands, plus backend engineering, APIs, and intelligent systems" />
   </a>
 </p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/55116927/188319849-9d4fed2d-497e-4ce3-9f06-8d3843f05cb4.gif" width="100%" alt="Banner"/>
-</p>
-<h1 align="center">Building Software Humans Trust & AI Understands.</h1>
-<h3 align="center">Backend Engineering • APIs • Intelligent Systems</h3>
+
+
 
 <p align="center">
   <a href="https://hamzalafsioui.com">

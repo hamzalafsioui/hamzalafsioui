@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hamzalafsioui.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=90&lines=Building+Software+Humans+Trust+%26+AI+Understands;Backend+Engineering+%E2%80%A2+APIs+%E2%80%A2+Intelligent+Systems" alt="Animated introduction: building software humans trust, backend engineering, APIs, and intelligent systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=90&lines=Building+Software+Humans+Trust+%26+AI+Understands;Backend+Engineering+%E2%80%A2+APIs+%E2%80%A2+Intelligent+Systems" alt="Animated introduction: building software humans trust and AI understands, plus backend engineering, APIs, and intelligent systems" />
   </a>
 </p>
 <p align="center">
